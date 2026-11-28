@@ -751,6 +751,8 @@ local workspaceApps = {
         "^com\\.anthropic\\.Claude$",
         "^chatgpt$",
         "^dev\\.zed\\.Zed$",
+        "^org\\.kde\\.kdevelop$",
+        "^Godot$",
     },
     docs = {
         "^obsidian$",
