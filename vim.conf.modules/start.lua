@@ -66,7 +66,7 @@ local servers = {
     'gopls',
     'rust_analyzer',
     'hls',
-    'pylsp',
+    'ty',
     'tinymist',
     'zls',
     'lua_ls'
