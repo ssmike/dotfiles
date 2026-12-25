@@ -29,6 +29,7 @@ hl.on("hyprland.start", function ()
     -- передаём окружение Wayland в D-Bus и systemd, иначе
     -- активируемые через D-Bus сервисы не найдут дисплей
     hl.exec_cmd("dbus-update-activation-environment --systemd --all")
+    hl.exec_cmd("akonadictl start")
 
     -- передаёт ключ из PAM демону и запускает его
     hl.exec_cmd("/usr/lib/pam_kwallet_init")
@@ -750,6 +751,7 @@ local workspaceApps = {
     code = {
         "^com\\.anthropic\\.Claude$",
         "^chatgpt$",
+        "^antigravity$",
         "^dev\\.zed\\.Zed$",
         "^org\\.kde\\.kdevelop$",
         "^Godot$",
