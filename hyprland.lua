@@ -708,6 +708,7 @@ local namedWorkspaces = {
     { name = "web",   monitor = "HDMI-A-1", id = 1 },
     { name = "code",  monitor = "HDMI-A-1", id = 2 },
     { name = "docs",  monitor = "HDMI-A-1", id = 3 },
+    { name = "game",   monitor = "HDMI-A-1", id = 4 },
     { name = "chats", monitor = "eDP-1", id = 8 },
     { name = "media", monitor = "eDP-1", id = 9 },
 }
@@ -729,6 +730,9 @@ local workspaceApps = {
         "^chromium-browser-beta$",
         "^firefox$",
         "^librewolf$",
+    },
+    game = {
+        "^steam$"
     },
     chats = {
         "^org\\.telegram\\.desktop$",
