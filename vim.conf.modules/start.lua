@@ -66,7 +66,7 @@ local servers = {
     'gopls',
     'rust_analyzer',
     'hls',
-    'pylsp',
+    'ty',
     'tinymist',
     'zls',
     'lua_ls'
@@ -303,3 +303,43 @@ require("monokai-nightasty").setup({
         highlights.LineNr = highlights.Normal
     end,
 })
+
+require("sidekick").setup({
+  nes = { enabled = false },
+  cli = {
+    win = {
+      layout = "right",
+      split = { width = 60 },
+    },
+  },
+})
+
+local cli = require("sidekick.cli")
+
+vim.keymap.set("n", "<leader>ac", function()
+  cli.toggle({ name = "claude" })
+end)
+
+vim.keymap.set("n", "<leader>ay", function()
+  cli.toggle({ name = "antigravity" })
+end)
+
+vim.keymap.set("n", "<leader>ak", function()
+  cli.toggle({ name = "kimi" })
+end)
+
+vim.keymap.set("n", "<leader>ax", function()
+  cli.toggle({ name = "codex" })
+end)
+
+vim.keymap.set("n", "<leader>ap", function()
+  cli.send({ msg = "{position}" })
+end)
+
+vim.keymap.set("x", "<leader>as", function()
+  cli.send({ msg = "{selection}" })
+end)
+
+vim.keymap.set("n", "<leader>af", function()
+  cli.send({ msg = "{file}" })
+end)
